@@ -25,14 +25,14 @@
   "peerDependencies": {
     "circuit-json": ">=0.0.564",
     "transformation-matrix": "*",
-    "zod": "3"
+    "zod": "^4.6.6"
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.2",
     "@tscircuit/miniflex": "^0.0.4",
     "@types/bun": "^1.2.9",
     "bun-match-svg": "^0.0.15",
-    "circuit-json": "0.0.564",
+    "circuit-json": "github:QuinnsCode/circuit-json#zod-v4-dist",
     "circuit-to-svg": "^0.0.413",
     "esbuild": "^0.20.2",
     "esbuild-register": "^3.5.0",
@@ -41,10 +41,14 @@
     "tscircuit": "^0.0.2202",
     "tsup": "^8.0.2",
     "typescript": "^5.4.5",
-    "zod": "^3.23.6"
+    "zod": "^4.6.6"
   },
   "dependencies": {
     "parsel-js": "^1.1.2",
     "@flatten-js/core": "^1.6.14"
+  },
+  "resolutions": {
+    "circuit-json": "github:QuinnsCode/circuit-json#zod-v4-dist",
+    "zod": "^4.6.6"
   }
 }
